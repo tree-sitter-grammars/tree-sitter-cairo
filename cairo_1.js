@@ -1,11 +1,8 @@
 // deno-lint-ignore-file ban-ts-comment
-/* eslint-disable arrow-parens */
-/* eslint-disable camelcase */
-/* eslint-disable-next-line spaced-comment */
 /// <reference types="tree-sitter-cli/dsl" />
 // @ts-check
 
-const {PREC, commaSep, commaSep1, sep1} = require('./utils');
+import {PREC, commaSep, commaSep1, sep1} from './utils.js';
 
 const numeric_types = [
   'u8',
@@ -29,7 +26,7 @@ const numeric_types = [
 
 const primitive_types = numeric_types.concat(['bool', 'str', 'char']);
 
-module.exports = {
+export default {
   _cairo_1_statement: $ => choice(
     $.use_declaration,
     $.extern_type_statement,
