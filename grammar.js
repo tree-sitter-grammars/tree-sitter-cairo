@@ -7,20 +7,17 @@
  */
 
 // deno-lint-ignore-file ban-ts-comment
-/* eslint-disable arrow-parens */
-/* eslint-disable camelcase */
-/* eslint-disable-next-line spaced-comment */
 /// <reference types="tree-sitter-cli/dsl" />
 // @ts-check
 
 'use strict';
 
-const {PREC} = require('./utils');
-const cairo_0_grammar = require('./cairo_0');
-const cairo_1_grammar = require('./cairo_1');
+import {PREC} from './utils.js';
+import cairo_0_grammar from './cairo_0.js';
+import cairo_1_grammar from './cairo_1.js';
 
 // Based on https://github.com/starkware-libs/cairo-lang/blob/master/src/starkware/cairo/lang/compiler/cairo.ebnf
-module.exports = grammar({
+export default grammar({
   name: 'cairo',
 
   conflicts: $ => [
@@ -79,4 +76,4 @@ module.exports = grammar({
   },
 });
 
-module.exports.PREC = PREC;
+export {PREC};

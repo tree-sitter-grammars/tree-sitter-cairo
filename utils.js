@@ -81,7 +81,7 @@ function optionalSep1(rule, separator) {
   return optional(sep1(rule, separator));
 }
 
-module.exports = {
+export {
   PREC,
   optionalCommaSep,
   commaSep,

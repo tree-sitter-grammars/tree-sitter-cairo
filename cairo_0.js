@@ -1,13 +1,10 @@
 // deno-lint-ignore-file ban-ts-comment
-/* eslint-disable arrow-parens */
-/* eslint-disable camelcase */
-/* eslint-disable-next-line spaced-comment */
 /// <reference types="tree-sitter-cli/dsl" />
 // @ts-check
 
-const {PREC, optionalCommaSep, commaSep, commaSep1, sep1} = require('./utils');
+import {PREC, optionalCommaSep, commaSep, commaSep1, sep1} from './utils.js';
 
-module.exports = {
+export default {
   // ╭──────────────────╮
   // │ Cairo 0.x Parser │
   // ╰──────────────────╯
