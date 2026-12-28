@@ -1,4 +1,5 @@
 {
+  "$schema": "https://tree-sitter.github.io/tree-sitter/assets/schemas/grammar.schema.json",
   "name": "cairo",
   "word": "identifier",
   "rules": {
@@ -7898,5 +7899,6 @@
     "_cairo_0_statement",
     "_cairo_1_expression",
     "_pattern"
-  ]
+  ],
+  "reserved": {}
 }

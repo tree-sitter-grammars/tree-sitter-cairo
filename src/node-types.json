@@ -204,52 +204,6 @@
     ]
   },
   {
-    "type": "_instruction_body",
-    "named": true,
-    "subtypes": [
-      {
-        "type": "call_instruction",
-        "named": true
-      },
-      {
-        "type": "inst_add_ap",
-        "named": true
-      },
-      {
-        "type": "inst_assert_eq",
-        "named": true
-      },
-      {
-        "type": "inst_data_word",
-        "named": true
-      },
-      {
-        "type": "inst_jmp_abs",
-        "named": true
-      },
-      {
-        "type": "inst_jmp_rel",
-        "named": true
-      },
-      {
-        "type": "inst_jmp_to_label",
-        "named": true
-      },
-      {
-        "type": "inst_jnz",
-        "named": true
-      },
-      {
-        "type": "inst_jnz_to_label",
-        "named": true
-      },
-      {
-        "type": "inst_ret",
-        "named": true
-      }
-    ]
-  },
-  {
     "type": "_pattern",
     "named": true,
     "subtypes": [
@@ -3017,7 +2971,43 @@
       "required": true,
       "types": [
         {
-          "type": "_instruction_body",
+          "type": "call_instruction",
+          "named": true
+        },
+        {
+          "type": "inst_add_ap",
+          "named": true
+        },
+        {
+          "type": "inst_assert_eq",
+          "named": true
+        },
+        {
+          "type": "inst_data_word",
+          "named": true
+        },
+        {
+          "type": "inst_jmp_abs",
+          "named": true
+        },
+        {
+          "type": "inst_jmp_rel",
+          "named": true
+        },
+        {
+          "type": "inst_jmp_to_label",
+          "named": true
+        },
+        {
+          "type": "inst_jnz",
+          "named": true
+        },
+        {
+          "type": "inst_jnz_to_label",
+          "named": true
+        },
+        {
+          "type": "inst_ret",
           "named": true
         }
       ]
@@ -3636,6 +3626,7 @@
   {
     "type": "program",
     "named": true,
+    "root": true,
     "fields": {},
     "children": {
       "multiple": false,
@@ -5180,7 +5171,8 @@
   },
   {
     "type": "comment",
-    "named": true
+    "named": true,
+    "extra": true
   },
   {
     "type": "const",
